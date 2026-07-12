@@ -3,6 +3,7 @@
 from setuptools import setup, find_packages
 
 setup(
+    license="MIT",
     name="flux-constraint",
     version="0.3.0",
     description="FLUX constraint checker SDK with GPU acceleration",
